@@ -122,7 +122,7 @@ Fine textures and detail come out crisper even with less extreme ISO values.
 (Sample images from Apple)
 
 
-Cameras that are not supported by RAW 9 default to older supported Apple RAW engine.
+Cameras that are not supported by RAW 9 use older supported Apple RAW engine.
 
 Unofficial list of RAW 9 supported cameras:
 
