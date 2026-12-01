@@ -1,0 +1,15 @@
+Lux Chymia License
+
+Copyright © 2026 TomesFi. All rights reserved.
+
+1. Use. You may download, install and use Lux Chymia free of charge, on any Mac you own or control.
+
+2. Your work. Photos you edit and extensions you create with Lux Chymia belong to you. You may share your extensions freely with other people. The restrictions below apply only to Lux Chymia itself, not to your photos or extensions.
+
+3. Restrictions. You may not sell, rent or redistribute Lux Chymia; to share it, link to the official download page. You may not modify, decompile or reverse-engineer it, except where the law expressly allows. You may not remove its copyright notices.
+
+4. Ownership. Lux Chymia and its source code remain the property of TomesFi. This license gives you no rights to the source code.
+
+5. No warranty. Lux Chymia is provided "as is", without warranty of any kind.
+
+6. Limitation of liability. To the maximum extent permitted by law, TomesFi is not liable for any damages arising from the use of Lux Chymia, including loss of data or images.
