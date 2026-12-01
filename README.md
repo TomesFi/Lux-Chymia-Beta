@@ -119,7 +119,7 @@ Fine textures and detail come out crisper even with less extreme ISO values.
  
 <img width="926" height="526" alt="Screenshot 2026-12-01 at 12 37 56" src="https://github.com/user-attachments/assets/04125e9e-e5dc-4450-84e4-c4235e41b6ec" />
  
-
+(Sample images from Apple)
 
 
 Cameras that are not supported by RAW 9 default to older supported Apple RAW engine.
