@@ -66,12 +66,15 @@ Lux Chymia comes with standard RAW processing adjustments, but also many more ad
 
 ## Build your own adjustment extensions easily with AI
 
-You can write a custom Metal kernel (math and code behind adjustments) in the Extension Builder, either with Ai that supports local MCP server connection (such as Claude, ChatGPT, Lumo AI etc) or code the kernels by hand. You can also combine existing adjustments without writing new kernel code for them.
+You can write a custom Metal kernel (math and code behind adjustments) in the Extension Builder, either with Ai that supports local MCP server connection or code the kernels by hand. You can also combine existing adjustments without writing new kernel code for them.
 
 For example ask AI for bleach bypass emulation with separate saturation and contrast sliders, or to create an emulation of specific film stock that you can fine tune with multiple sliders. Or do that for multiple film stocks and combine their adjustments. Or make whatever type of image processing you can imagine.
-
  
 <img width="1674" height="1243" alt="Screenshot 2026-12-01 at 19 19 04" src="https://github.com/user-attachments/assets/44297da7-788b-499d-978d-0a0f7b2a85dd" />
+
+Because the MCP server on Lux Chymia runs locally and is not exposed to internet, some AI services that have MCP capability cant connect to the server. 
+
+Tested working on Claude, ChatGPT Codex and Proton Lumo AI, and should work with any that connect to MCP locally.
 
 
 ## LUTs
