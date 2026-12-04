@@ -74,7 +74,7 @@ For example ask AI for bleach bypass emulation with separate saturation and cont
 
 Because the MCP server on Lux Chymia runs locally and is not exposed to internet, some AI services that have MCP capability cant connect to the server. 
 
-Tested working on Claude, ChatGPT Codex and Proton Lumo AI, and should work with any that connect to MCP locally.
+Tested working on Claude Desktop, ChatGPT Codex and Proton Lumo AI, and should work with any that connect to MCP locally.
 
 
 ## LUTs
@@ -164,3 +164,7 @@ No crop reset.
 Lens correction is currently quite limited to what Apple offers, and they dont list all cameras and lenses that do offer it. I plan on adding wider support for more lens correction profiles at some point. Lens correction toggle is greyed out for unsupported camera/lens combinations.
 
 No “Open in” other apps or “Open in Lux Chymia” for files from finder.
+
+____________________
+
+If you have questions, comments or what ever to say about the app, the repo includes a discussion section (also use these for bug reports), or you can comment on the Reddit post https://www.reddit.com/u/TomesFi/s/Xqfx2XXaas 
